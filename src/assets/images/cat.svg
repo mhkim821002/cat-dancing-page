@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Cat body -->
+  <ellipse cx="100" cy="130" rx="45" ry="35" fill="#ff7f50" stroke="#333" stroke-width="2"/>
+
+  <!-- Cat head -->
+  <circle cx="100" cy="80" r="35" fill="#ff7f50" stroke="#333" stroke-width="2"/>
+
+  <!-- Cat ears -->
+  <polygon points="75,55 85,35 95,55" fill="#ff7f50" stroke="#333" stroke-width="2"/>
+  <polygon points="105,55 115,35 125,55" fill="#ff7f50" stroke="#333" stroke-width="2"/>
+
+  <!-- Inner ears -->
+  <polygon points="78,50 85,40 92,50" fill="#ffb6c1"/>
+  <polygon points="108,50 115,40 122,50" fill="#ffb6c1"/>
+
+  <!-- Cat face -->
+  <!-- Eyes -->
+  <ellipse cx="90" cy="75" rx="8" ry="10" fill="#333"/>
+  <ellipse cx="110" cy="75" rx="8" ry="10" fill="#333"/>
+  <ellipse cx="92" cy="73" rx="3" ry="4" fill="#fff"/>
+  <ellipse cx="112" cy="73" rx="3" ry="4" fill="#fff"/>
+
+  <!-- Nose -->
+  <polygon points="100,85 95,90 105,90" fill="#ff69b4"/>
+
+  <!-- Mouth -->
+  <path d="M100,90 Q95,95 90,92" stroke="#333" stroke-width="2" fill="none"/>
+  <path d="M100,90 Q105,95 110,92" stroke="#333" stroke-width="2" fill="none"/>
+
+  <!-- Whiskers -->
+  <line x1="70" y1="80" x2="85" y2="82" stroke="#333" stroke-width="2"/>
+  <line x1="70" y1="85" x2="85" y2="85" stroke="#333" stroke-width="2"/>
+  <line x1="70" y1="90" x2="85" y2="88" stroke="#333" stroke-width="2"/>
+
+  <line x1="115" y1="82" x2="130" y2="80" stroke="#333" stroke-width="2"/>
+  <line x1="115" y1="85" x2="130" y2="85" stroke="#333" stroke-width="2"/>
+  <line x1="115" y1="88" x2="130" y2="90" stroke="#333" stroke-width="2"/>
+
+  <!-- Cat paws -->
+  <ellipse cx="75" cy="155" rx="8" ry="12" fill="#ff7f50" stroke="#333" stroke-width="2"/>
+  <ellipse cx="95" cy="155" rx="8" ry="12" fill="#ff7f50" stroke="#333" stroke-width="2"/>
+  <ellipse cx="105" cy="155" rx="8" ry="12" fill="#ff7f50" stroke="#333" stroke-width="2"/>
+  <ellipse cx="125" cy="155" rx="8" ry="12" fill="#ff7f50" stroke="#333" stroke-width="2"/>
+
+  <!-- Cat tail -->
+  <ellipse cx="140" cy="120" rx="8" ry="25" fill="#ff7f50" stroke="#333" stroke-width="2" transform="rotate(30 140 120)"/>
+</svg>
